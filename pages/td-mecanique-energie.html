@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TD Mécanique – Chapitre Énergie</title>
+<style>
+  :root {
+    --fond: #ffffff;
+    --texte: #1f2933;
+    --discret: #5f6c7b;
+    --bleu: #1d4ed8;
+    --bleu-clair: #eef3ff;
+    --trait: #d9dee5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--texte);
+    background: var(--fond);
+  }
+  header {
+    background: var(--bleu);
+    color: #fff;
+    padding: 36px 20px;
+  }
+  header h1 { margin: 0; font-size: 1.7rem; font-weight: 700; }
+  header p { margin: 6px 0 0; opacity: .85; }
+  main { max-width: 820px; margin: 0 auto; padding: 24px 20px 60px; }
+  section { padding: 28px 0; border-bottom: 1px solid var(--trait); }
+  section:last-child { border-bottom: none; }
+  h2 { font-size: 1.35rem; margin: 0 0 14px; color: var(--bleu); }
+  h3 { font-size: 1.05rem; margin: 18px 0 6px; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  .formule {
+    background: var(--bleu-clair);
+    border-left: 4px solid var(--bleu);
+    padding: 10px 14px;
+    margin: 10px 0;
+    font-family: "Cambria Math", "Times New Roman", serif;
+    font-size: 1.05rem;
+  }
+  .enonce {
+    border: 1px solid var(--trait);
+    padding: 14px 16px;
+    margin: 10px 0 14px;
+    background: #fafbfc;
+  }
+  .video {
+    display: inline-block;
+    padding: 9px 16px;
+    background: var(--bleu);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: .95rem;
+  }
+  .video:hover, .video:focus-visible { background: #1e40af; }
+  .note { color: var(--discret); font-size: .9rem; }
+  .vec { position: relative; font-style: italic; }
+  .vec::before {
+    content: "→";
+    position: absolute;
+    top: -.6em;
+    left: .1em;
+    font-size: .7em;
+    font-style: normal;
+  }
+  .enonce h4 { margin: 0 0 8px; font-size: 1rem; }
+  .enonce ol { padding-left: 22px; }
+  .enonce li { margin-bottom: 8px; }
+  .figure { text-align: center; margin: 14px 0; }
+  .figure svg { width: 100%; max-width: 460px; height: auto; }
+  .lecteur { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 10px 0 14px; background: #000; }
+  .lecteur iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .equation { text-align: center; font-size: 1.05rem; margin: 10px 0; }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    header h1 { font-size: 1.4rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>TD Mécanique – Chapitre Énergie</h1>
+  <p>Résumé du cours et exercices corrigés en vidéo</p>
+</header>
+
+<main>
+
+  <!-- ===== RÉSUMÉ DU COURS ===== -->
+  <section id="resume">
+    <h2>Résumé du cours (déjà vu)</h2>
+
+    <h3>Vidéo</h3>
+    <div class="lecteur">
+      <iframe src="https://pod.unistra.fr/video/64929-bandicam-2026-12-01t08-06-20-626zwebm/?is_iframe=true" title="Résumé du cours – Énergie" allowfullscreen></iframe>
+    </div>
+    <p><a class="video" href="https://pod.unistra.fr/video/64929-bandicam-2026-12-01t08-06-20-626zwebm/" target="_blank" rel="noopener">Ouvrir la vidéo dans un nouvel onglet</a></p>
+  </section>
+
+  <!-- ===== EXERCICE 1 ===== -->
+  <section id="exercice-1">
+    <h2>Exercice 1 : Énergie potentielle d’un ressort</h2>
+    <div class="enonce">
+      <p>Un ressort de constante de raideur <i>k</i> et de longueur à vide <i>l</i><sub>0</sub> est accroché au bord d’une table. Son autre extrémité est reliée à un objet, assimilé à un point matériel <i>M</i>, qui peut se déplacer sans frottement sur la table. Le mouvement est unidimensionnel le long d’un axe <i>Ox</i>, dont l’origine correspond à la position d’équilibre.</p>
+
+      <div class="figure">
+        <svg viewBox="0 0 460 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ressort de longueur à vide l0 relié à une masse M, axe Ox d’origine O à l’équilibre">
+          <defs>
+            <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/>
+            </marker>
+            <marker id="fb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/>
+            </marker>
+          </defs>
+          <!-- axe -->
+          <line x1="20" y1="150" x2="440" y2="150" stroke="#1f2933" stroke-width="2" marker-end="url(#fl)"/>
+          <!-- ligne d'équilibre -->
+          <line x1="210" y1="20" x2="210" y2="150" stroke="#1f2933" stroke-width="1" stroke-dasharray="4 4"/>
+          <!-- longueur à vide -->
+          <line x1="40" y1="60" x2="210" y2="60" stroke="#1f2933" stroke-width="1.5" marker-start="url(#fl)" marker-end="url(#fl)"/>
+          <text x="125" y="48" text-anchor="middle" font-family="Cambria, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#1f2933">l<tspan font-size="12" dy="4">0</tspan></text>
+          <!-- mur -->
+          <line x1="40" y1="100" x2="40" y2="140" stroke="#1f2933" stroke-width="3"/>
+          <!-- ressort -->
+          <polyline points="40,120 55,120 62,105 76,135 90,105 104,135 118,105 132,135 146,105 160,135 174,105 188,135 195,120 232,120" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+          <!-- masse -->
+          <rect x="232" y="85" width="100" height="65" fill="#eef3ff" stroke="#1f2933" stroke-width="2.5"/>
+          <text x="282" y="127" text-anchor="middle" font-family="Cambria, 'Times New Roman', serif" font-style="italic" font-weight="bold" font-size="26" fill="#1f2933">M</text>
+          <!-- vecteur i -->
+          <line x1="40" y1="150" x2="78" y2="150" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#fb)"/>
+          <text x="52" y="176" font-family="Cambria, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#1d4ed8">i</text>
+          <path d="M49,162 L57,162" stroke="#1d4ed8" stroke-width="1.5"/>
+          <!-- O -->
+          <circle cx="210" cy="150" r="4" fill="#1f2933"/>
+          <text x="210" y="176" text-anchor="middle" font-family="Cambria, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#1f2933">O</text>
+          <!-- x -->
+          <text x="440" y="176" text-anchor="middle" font-family="Cambria, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#1f2933">x</text>
+        </svg>
+      </div>
+
+      <p>Lorsque <i>M</i> est écarté de sa position d’équilibre, il est soumis à la force de rappel élastique du ressort :</p>
+      <p class="equation"><span class="vec">F</span><sub>R</sub> = −<i>k</i> <i>x</i> <span class="vec">i</span>.</p>
+
+      <ol>
+        <li>Faire le bilan des forces qui s’exercent sur l’objet. Expliquer pourquoi seul le travail de la force de rappel est non nul.</li>
+        <li>Donner l’expression du travail élémentaire d<i>W</i> de la force <span class="vec">F</span><sub>R</sub> lorsque l’objet est déplacé d’une quantité d<i>x</i>.</li>
+        <li>La force de rappel est <strong>conservative</strong>. Déterminer l’énergie potentielle <i>E</i><sub>p</sub>(<i>x</i>) dont elle dérive. On choisira la constante d’intégration de telle sorte que <i>E</i><sub>p</sub> = 0 à la position d’équilibre.</li>
+      </ol>
+    </div>
+    <div class="lecteur">
+      <iframe src="https://pod.unistra.fr/video/64930-bandicam-2026-12-01t08-34-43-428zwebm/?is_iframe=true" title="Explication de l’exercice 1" allowfullscreen></iframe>
+    </div>
+    <p><a class="video" href="https://pod.unistra.fr/video/64930-bandicam-2026-12-01t08-34-43-428zwebm/" target="_blank" rel="noopener">Ouvrir l’explication en nouvel onglet</a></p>
+  </section>
+
+  <!-- ===== EXERCICE 2 ===== -->
+  <section id="exercice-2">
+    <h2>Exercice 2 : Skatepark</h2>
+    <div class="enonce">
+      <p>Au skatepark de la citadelle, un enfant sur une planche à roulettes descend une pente <i>AB</i>. Il aborde la pente en <i>A</i> avec une vitesse nulle. On note <i>h</i> la différence de hauteur entre <i>A</i> et <i>B</i>. On assimile l’ensemble enfant-planche à un point matériel de masse <i>m</i>.</p>
+      <ol>
+        <li>On néglige tous les frottements. Que peut-on dire de l’énergie mécanique du point matériel ?</li>
+        <li>Calculer la norme <i>v</i><sub>B</sub> de la vitesse de l’enfant en <i>B</i>.</li>
+        <li>Il aborde à cette vitesse une montée <i>BC</i>. À quelle hauteur <i>h</i>′ de <i>B</i> sa vitesse aura-t-elle diminué de moitié ?</li>
+        <li>Calculer numériquement <i>v</i><sub>B</sub> et <i>h</i>′ sachant que <i>h</i> = 10 m et <i>g</i> = 9,8 m s<sup>−2</sup>.</li>
+      </ol>
+    </div>
+    <div class="lecteur">
+      <iframe src="https://pod.unistra.fr/video/64931-bandicam-2026-12-01t08-59-21-923zwebm/?is_iframe=true" title="Explication de l’exercice 2" allowfullscreen></iframe>
+    </div>
+    <p><a class="video" href="https://pod.unistra.fr/video/64931-bandicam-2026-12-01t08-59-21-923zwebm/" target="_blank" rel="noopener">Ouvrir l’explication en nouvel onglet</a></p>
+  </section>
+
+
+  <!-- Pour ajouter un exercice : copie un bloc <section> ci-dessus,
+       change l’id et le numéro, puis colle le nouvel énoncé et le lien. -->
+
+</main>
+
+</body>
+</html>
