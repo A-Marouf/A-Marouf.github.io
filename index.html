@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CV – Abderahmane Marouf</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#04101f;--ink:#e8f1fa;--mute:#9bb2c9;--cy:#38d6ee;--am:#ffb259;--glass:rgba(8,24,46,.58);--line:rgba(120,190,230,.22);
+ color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:1.4rem;padding:.9rem 1.2rem;overflow-x:auto;background:linear-gradient(var(--bg),transparent)}
+nav a{color:var(--mute);text-decoration:none;font-size:.92rem;white-space:nowrap}
+nav a:hover,nav a:focus-visible{color:var(--cy);outline:none}
+main{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:0 1.2rem 5rem}
+.hero{min-height:92vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:1rem}
+.view{display:none}.view.on{display:block}
+nav{justify-content:center}nav a[aria-current=page]{color:var(--cy);border-bottom:1px solid var(--cy)}
+.photo{width:clamp(180px,34vw,260px);aspect-ratio:1;border-radius:50%;margin:1.6rem 0;position:relative;overflow:hidden;border:2px solid rgba(120,190,230,.55);box-shadow:0 0 60px rgba(56,214,238,.25);background:#0b2442;display:grid;place-items:center;font:300 4rem Fraunces,serif;color:var(--cy)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;text-align:left;width:100%;margin-top:1rem}
+.themes .panel h3{margin:0 0 .3rem;font:600 1.05rem Fraunces,serif;color:var(--am)}.themes p{margin:0;color:var(--mute);font-size:.92rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.2rem}
+.chips button{font:inherit;font-size:.88rem;color:var(--mute);background:var(--glass);border:1px solid var(--line);border-radius:99px;padding:.3rem .95rem;cursor:pointer}
+.chips button[aria-pressed=true]{color:var(--bg);background:var(--cy);border-color:var(--cy)}
+.chips button:focus-visible{outline:2px solid var(--am)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem}
+.card h3{margin:0;font-size:1rem}.card small{color:var(--am)}.card p{margin:.3rem 0 0;color:var(--mute);font-size:.9rem}
+h1{font:300 clamp(2.6rem,9vw,5.6rem)/1 Fraunces,Georgia,serif;margin:0 0 .6rem;letter-spacing:-.02em}
+.role{font-size:1.2rem;color:var(--am);margin:0 0 1.2rem}
+.lede{max-width:34em;color:#c9d9ea;margin:0 0 1.4rem;text-shadow:0 0 14px #050e2a,0 0 6px #050e2a,0 0 2px #050e2a}h1,.role{text-shadow:0 0 18px #050e2a}
+.links{display:flex;flex-wrap:wrap;gap:.6rem}
+.links a{color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:.35rem .9rem;text-decoration:none;font-size:.88rem;background:var(--glass);backdrop-filter:blur(8px)}
+.links a:hover,.links a:focus-visible{border-color:var(--cy);color:var(--cy);outline:none}
+.hint{margin-top:2rem;font-size:.82rem;color:var(--mute)}
+section{margin-top:3.5rem}
+h2{font:600 1.7rem/1.2 Fraunces,Georgia,serif;margin:0 0 1.2rem}
+.panel{background:var(--glass);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.5rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem}
+.stats b{display:block;font:300 2.4rem/1 Fraunces,serif;color:var(--cy)}
+.stats span{color:var(--mute);font-size:.88rem}
+.proj{border-left:2px solid var(--cy);margin:0 0 1rem;padding:.1rem 0 .1rem 1rem}
+.proj h3{font-size:1.05rem;margin:0}.proj time{color:var(--am);font-size:.85rem}
+.proj p{margin:.3rem 0;color:var(--mute);font-size:.95rem}
+.proj small{color:var(--mute);opacity:.8}
+details{border-top:1px solid var(--line);padding:.7rem 0}
+summary{cursor:pointer;font-weight:500}summary:focus-visible{outline:2px solid var(--cy)}
+ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--mute)}li{margin:.35rem 0}
+.tl{list-style:none;padding:0;margin:0}.tl li{display:grid;grid-template-columns:110px 1fr;gap:1rem;color:var(--ink)}
+.tl time{color:var(--am);font-size:.9rem}.tl span{color:var(--mute)}
+@media(max-width:560px){.tl li{grid-template-columns:1fr;gap:0}}
+.ctl{position:fixed;z-index:6;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:.6rem;background:var(--glass);border:1px solid var(--line);border-radius:99px;padding:.3rem .9rem;backdrop-filter:blur(8px);font-size:.82rem;color:var(--mute)}.ctl[hidden],.ctl [hidden]{display:none!important}.ctl button{font:inherit;color:var(--ink);background:rgba(56,214,238,.16);border:1px solid var(--cy);border-radius:99px;padding:.15rem .7rem;cursor:pointer}.ctl input{accent-color:var(--cy);width:110px}
+footer{margin-top:4rem;color:var(--mute);font-size:.9rem}
+footer a{color:var(--cy)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.av{width:64px;height:64px;border-radius:50%;position:relative;overflow:hidden;flex:none;background:#0b2442;border:1px solid var(--line);display:grid;place-items:center;font:300 1.2rem Fraunces,serif;color:var(--cy)}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.person{display:flex;gap:1rem;align-items:flex-start;margin:0 0 1rem}.person h3{margin:0;font-size:1.02rem}.person small{color:var(--am)}.person p{margin:.25rem 0 0;color:var(--mute);font-size:.92rem}
+.gal{display:flex;flex-wrap:wrap;gap:.6rem;margin:.5rem 0}.gal img{max-width:100%;max-height:230px;border-radius:10px;border:1px solid var(--line)}.gal img.big{max-height:330px;width:auto}
+.logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}.logos div{display:flex;gap:.8rem;align-items:center;color:var(--mute);font-size:.9rem}.logos img{height:44px;max-width:90px;object-fit:contain;background:#fff;border-radius:6px;padding:3px}
+.tbl{width:100%;border-collapse:collapse;font-size:.9rem}.tbl th,.tbl td{text-align:left;padding:.4rem .5rem;border-bottom:1px solid var(--line)}.tbl th{color:var(--am);font-weight:500}.tbl td{color:var(--mute)}.tbl td:nth-child(3){color:var(--ink)}
+.tblw{overflow-x:auto}
+.skills h3{margin:.9rem 0 .3rem;font-size:.95rem;color:var(--am)}.skills span{display:inline-block;margin:.15rem .3rem .15rem 0;padding:.1rem .65rem;border:1px solid var(--line);border-radius:99px;font-size:.84rem;color:var(--mute)}
+.talk{display:flex;gap:1rem;align-items:center;margin:0 0 1rem}.talk img{height:48px;max-width:110px;object-fit:contain;background:#fff;border-radius:6px;padding:3px;flex:none}.talk p{margin:0;color:var(--mute);font-size:.94rem}.talk b{color:var(--ink)}
+.pubs{padding-left:1.2rem}.pubs li{margin:.55rem 0;color:var(--mute);font-size:.92rem}.pubs a{color:var(--cy)}.pubs b{color:var(--ink);font-weight:500}.pubs em{color:#c9d9ea}
+details.pb{border-top:1px solid var(--line);padding:.6rem 0}details.pb summary{font-weight:500}
+.pubs.plain{list-style:none;padding-left:0}.pubs .n{color:var(--am);font-size:.8rem;margin-right:.3rem}.tag{display:inline-block;font-size:.72rem;color:var(--am);border:1px solid var(--am);border-radius:99px;padding:0 .5rem;margin-left:.4rem}
+</style>
+</head>
+<body>
+<canvas id="flow" aria-hidden="true"></canvas><nav id="nav" aria-label="Sections"><a href="index.html" aria-current="page">Home</a><a href="pages/publications.html">Publications</a><a href="pages/teaching.html">Teaching</a><a href="pages/talks.html">Talks</a><a href="pages/research.html">Research Group</a><a href="mailto:amarouf@unistra.fr">Contact</a></nav>
+<main>
+<div class="view on" id="v-home"><header class="hero">
+ <h1>Abderahmane Marouf</h1>
+ <p class="role">Associate Professor · University of Strasbourg · ICUBE</p>
+ <div class="photo" id="photo"><span aria-hidden="true">AM</span><img src="images/Abderahmane-Marouf.jpg" alt="Abderahmane Marouf" onerror="this.remove()"></div>
+ <p class="lede">My group simulates how fluids separate, mix, boil and condense, from turbulent wakes on wings to bubbles on heated surfaces. The stream behind this page is one of those flows: wind swirling in the spirit of Van Gogh.</p>
+ <div class="links">
+  <a href="https://scholar.google.com/citations?user=NL3l9YcAAAAJ&hl=en">Google Scholar</a>
+  <a href="https://www.researchgate.net/profile/Abderahmane-Marouf">ResearchGate</a>
+  <a href="https://www.linkedin.com/in/amarouf/">LinkedIn</a>
+  <a href="https://orcid.org/0000-0002-5791-3666">ORCID</a>
+  <a href="https://a-marouf.github.io/pages/publications.html">Publications</a></div>
+ <div class="themes">
+  <div class="panel"><h3>Turbulence &amp; aerodynamics</h3><p>Hybrid RANS/LES, laminar separation bubbles, shock/boundary-layer interaction, gust flows.</p></div>
+  <div class="panel"><h3>Multiphase flows</h3><p>Boiling, condensation and compressible two-phase flows for thermal energy systems.</p></div>
+  <div class="panel"><h3>Flow control &amp; ML-ROM</h3><p>Active control, morphing wings and machine-learning reduced-order models for CFD.</p></div>
+ </div>
+ <p class="hint">Move your cursor to stir the wind.</p></header><section id="about"><h2>About</h2>
+ <div class="panel"><p style="margin-top:0">Member of the ICUBE Laboratory. Research interests: fluid mechanics, multiphase modelling of boiling and condensation, aerodynamics, turbulence modelling, flow control, and machine-learning reduced-order models applied to CFD.</p>
+ <div class="stats"><div><b>100+</b><span>Publications</span></div><div><b>13+</b><span>Projects completed</span></div><div><b>10+</b><span>Years of experience</span></div><div><b>10+</b><span>Research partners</span></div></div></div>
+</section><section id="projects"><h2>Research projects</h2><div class="panel"><div class="proj"><h3>2PhaseEx · Two-phase exchanger</h3><time>2024–2027</time><p>Closed-circuit heat exchanger based on the thermosyphon principle, with eco-friendly fluids for thermal energy recovery.</p><div class="gal"><img class="big" src="images/2PhasEx1.gif" alt="2PhaseEx · Two-phase exchanger" loading="lazy" onerror="this.remove()"></div><small>Partners: ICUBE, Hochschule Karlsruhe, European and regional institutions</small></div><div class="proj"><h3>BEALIVE · Horizon EIC</h3><time>2023–2026</time><p>Bio-inspired, electro-active “live skin” for morphing wings, using a travelling-wave concept for aeronautics.</p><div class="gal"><img src="images/DDES-RS.gif" alt="BEALIVE · Horizon EIC" loading="lazy" onerror="this.remove()"></div><small>Partners: ICUBE, ONERA, POLIMI, CFS Engineering</small></div><div class="proj"><h3>Micro-FloTec · Horizon EU</h3><time>2023–2027</time><p>Multiphase heat transfer performance, flow resistance and surface modification for thermal management.</p><small>Partners: ICUBE, Univ. of Rennes, Univ. of Aveiro</small></div><div class="proj"><h3>Garteur EG-78 · Hybrid RANS/LES</h3><time>2021–2024</time><p>Improving hybrid RANS/LES methods for aerospace design, aeroacoustics and industrial flow prediction.</p><div class="gal"><img src="images/synth.png" alt="Garteur EG-78 · Hybrid RANS/LES" loading="lazy" onerror="this.remove()"></div><small>Partners: ICUBE, ONERA, SAAB, Univ. of Manchester</small></div><div class="proj"><h3>AFC4TR · Active flow control, tilt-rotor</h3><time>2020–2022</time><p>Pulsed-air active flow control to manage vortical flow on tilt-rotor aircraft.</p><div class="gal"><img src="images/HF-DDES.gif" alt="AFC4TR · Active flow control, tilt-rotor" loading="lazy" onerror="this.remove()"><img src="images/HF-DDES1.gif" alt="AFC4TR · Active flow control, tilt-rotor" loading="lazy" onerror="this.remove()"></div><small>Partners: CFS Engineering, EPFL, ICUBE/Unistra, Leonardo Helicopters</small></div><div class="proj"><h3>TEAMAero · Flow control and shock mitigation</h3><time>2020–2024</time><p>Better understanding of shock wave and boundary layer interactions in aeronautics.</p><div class="gal"><img src="images/teamaero2.gif" alt="TEAMAero · Flow control and shock mitigation" loading="lazy" onerror="this.remove()"></div><small>Partners: IMFT, IMP-PAN, Gdansk</small></div><div class="proj"><h3>Garteur AG59 · Laminar separation bubbles</h3><time>2019–2022</time><p>Enhancing numerical simulations of laminar separation bubbles in aerodynamics.</p><div class="gal"><img src="images/laminar_transition.png" alt="Garteur AG59 · Laminar separation bubbles" loading="lazy" onerror="this.remove()"></div><small>Partners: CIRA, ONERA, DLR, ICUBE/Unistra</small></div><div class="proj"><h3>Smart Morphing and Sensing (SMS), H2020</h3><time>2017–2020</time><p>Electro-active actuators for aircraft high-lift systems to improve aerodynamics.</p><small>Partners: INPT, ONERA, POLIMI, NTUA and others</small></div><div class="proj"><h3>ANR COMPET</h3><time>2025–2029</time><p>Modelling compressible two-phase flows for energy and transport applications.</p><small>Partners: ICUBE, Pprime Poitiers, LEGI Grenoble</small></div><div class="proj"><h3>ANR EMBIA</h3><time>2021–2025</time><p>Bio-inspired multiscale live-skin interfaces for aeronautics, inspired by marine biology.</p><small>Partners: ICUBE, IMFT, LAPLACE</small></div><div class="proj"><h3>MINOTHOR · Airbus morphing drone</h3><time>2020</time><p>Testing hybrid morphing concepts on an unmanned aerial drone in real flight.</p><small>Partners: Airbus R&T, IMFT, LAPLACE</small></div><div class="proj"><h3>Dynamic contrast-enhanced ultrasonography</h3><p>Numerical simulations for the calibration setup of a DCE-US imaging protocol.</p><div class="gal"><img src="images/Graphical_table_of_content_final.png" alt="Dynamic contrast-enhanced ultrasonography" loading="lazy" onerror="this.remove()"></div></div><div class="proj"><h3>ANR CAMI</h3><time>2016</time><p>Biomechanical simulation for medical-surgical interventions, with magnetic resonance elastography.</p><div class="gal"><img src="images/Visco-elastic-wave.png" alt="ANR CAMI" loading="lazy" onerror="this.remove()"></div><small>Partners: ICUBE, AVR Robotics, LAPLACE</small></div><div class="proj"><h3>PRACE allocations</h3><p>High-performance computing allocations for large-scale simulations.</p></div></div></section><section id="path"><h2>Path</h2>
+ <div class="panel">
+  <ul class="tl">
+   <li><time>2021–now</time><span>Associate Professor, University of Strasbourg</span></li>
+   <li><time>Postdoc</time><span>H2020 CleanSky2, with Leonardo Helicopters (Italy) and CFS Engineering (Switzerland)</span></li>
+   <li><time>Visits</time><span>Nagoya University (turbulence interfaces), EPFL (NSMB code), Polytechnique Montréal (multiphase code)</span></li>
+   <li><time>2017–2020</time><span>PhD, Aerodynamics and turbulence modelling, Strasbourg / INP Toulouse, IMFT</span></li>
+   <li><time>2015–2017</time><span>MSc, Computational Engineering Science, Strasbourg</span></li>
+   <li><time>2013–2015</time><span>MSc, Aeronautics, IAES</span></li>
+   <li><time>2010–2013</time><span>BSc, Aeronautical Engineering, IAES</span></li>
+  </ul>
+  <p style="color:var(--mute);margin-bottom:0">Collaborators include ONERA, CIRA, DLR, NLR, IMFT, POLIMI, NTUA, HKA Karlsruhe, ENSMA, LEGI and Ontario Tech.</p>
+ </div>
+</section><section id="awards"><h2>Awards</h2>
+ <div class="panel"><ul style="margin:0;color:var(--ink)">
+  <li>PRACE Success Story in Engineering</li>
+  <li>Best Oral Presentation, 3AF International Conference (2018)</li>
+  <li>Best Poster, IUTAM and University of Strasbourg</li></ul></div>
+</section></div>
+<footer id="contact"><h2>Contact</h2>
+ <p><a href="mailto:amarouf@unistra.fr">amarouf@unistra.fr</a><br>ICube Laboratory, UMR 7357, Manufacture des tabacs, 1 cour des Cigarières, 67070 Strasbourg</p></footer>
+</main>
+<script>window.PAGE="home"</script>
+<script>
+var nav=document.getElementById('nav');
+function route(){var h=window.PAGE||(location.hash||'#home').slice(1);if(!document.getElementById('v-'+h))h='home';
+ document.querySelectorAll('.view').forEach(function(v){v.classList.toggle('on',v.id=='v-'+h)});
+ nav.querySelectorAll('a[href^="#"]').forEach(function(a){a.removeAttribute('aria-current');if(a.hash=='#'+h)a.setAttribute('aria-current','page')});window.scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+(function(){
+ var cv=document.getElementById('flow'),g=cv.getContext('2d'),W,H,SP=[],VT=[],mx=null,my=null,lmx=null,lmy=0,sx=null,sy=0,side=1,pvx=0,pvy=0,st=0,
+  reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,NB=18,cols=[],SPD=reduce?.08:.3,
+  PAL=[[10,24,100],[18,48,160],[30,92,205],[64,156,228],[130,205,236],[215,232,205],[246,226,120],[250,194,58],[255,238,165]];
+ for(var q=0;q<NB;q++){var ff=q/(NB-1)*(PAL.length-1),k0=Math.min(Math.floor(ff),PAL.length-2),t0=ff-k0,A=PAL[k0],B=PAL[k0+1];
+  cols.push('rgba('+[0,1,2].map(function(j){return Math.round(A[j]+(B[j]-A[j])*t0)}).join(',')+',.85)')}
+ function mkv(x){var rc=60+Math.random()*90;return{x:x,y:Math.random()*H,rc:rc,G:(Math.random()<.5?-1:1)*(3+Math.random()*1.5)*rc,ph:Math.random()*6.28}}
+ function size(){W=innerWidth;H=innerHeight;cv.width=W;cv.height=H;g.fillStyle='#050e2a';g.fillRect(0,0,W,H);
+  var n=Math.min(2600,Math.floor(W*H/430));SP=[];for(var i=0;i<n;i++)SP.push({x:Math.random()*W,y:Math.random()*H,a:Math.random()*400});
+  VT=[];var nv=Math.max(5,Math.round(W/160));for(var k=0;k<nv;k++)VT.push(mkv(Math.random()*W*1.2-W*.1))}
+ function frame(){
+  st+=.016*SPD;g.fillStyle='rgba(5,14,42,.04)';g.fillRect(0,0,W,H);
+  var U=Math.max(1.6,W/420),bins=[],i,k,p,v;for(i=0;i<NB;i++)bins.push([]);
+  for(k=0;k<VT.length;k++){v=VT[k];v.x+=U*.55*SPD;v.y+=Math.sin(st*.4+v.ph)*.25*SPD;
+   if(v.u){v.G*=.9985;if(Math.abs(v.G)<.7*v.rc||v.x>W+v.rc*2.5){VT.splice(k,1);k--}}else if(v.x>W+v.rc*2.5)VT[k]=mkv(-v.rc*2)}
+  if(mx!==null){if(lmx!==null){pvx+=((mx-lmx)-pvx)*.2;pvy+=((my-lmy)-pvy)*.2}lmx=mx;lmy=my;
+   if(sx===null){sx=mx;sy=my}
+   var dd=Math.hypot(mx-sx,my-sy);
+   if(dd>70){var nx=-(my-sy)/dd,ny=(mx-sx)/dd,rc2=45+Math.random()*25;side=-side;
+    VT.push({x:mx+nx*side*rc2*.6,y:my+ny*side*rc2*.6,rc:rc2,G:side*(3.2+Math.min(dd,200)/100)*rc2,ph:0,u:1});sx=mx;sy=my;
+    var nu=0;for(k=0;k<VT.length;k++)if(VT[k].u)nu++;
+    for(k=0;nu>18&&k<VT.length;k++)if(VT[k].u){VT.splice(k,1);nu--;k--}}}
+  for(i=0;i<SP.length;i++){p=SP[i];
+   var u=U*(1+.25*Math.sin(p.y/170+st*.3*3)),w=.5*U*Math.sin(p.x/150-st*1.1*3+p.y/240),dx,dy,d2;
+   for(k=0;k<VT.length;k++){v=VT[k];dx=p.x-v.x;dy=p.y-v.y;d2=dx*dx+dy*dy;var r2=v.rc*v.rc;if(d2>16*r2)continue;
+    var kk=v.G*Math.exp(-d2/(4*r2))/r2;u-=dy*kk;w+=dx*kk}
+   if(mx!==null){dx=p.x-mx;dy=p.y-my;d2=dx*dx+dy*dy;if(d2<40000){var ww=Math.exp(-d2/6400)*.3;u+=pvx*ww;w+=pvy*ww}}
+   var sp=Math.hypot(u,w),b=Math.max(0,Math.min(NB-1,Math.floor(sp/(U*2.8)*NB))),px=p.x,py=p.y;
+   p.x+=u*SPD;p.y+=w*SPD;p.a--;bins[b].push(px-u*SPD*4,py-w*SPD*4,p.x,p.y);
+   if(p.x>W+20||p.y<-20||p.y>H+20||p.a<0){p.x=Math.random()<.7?-5:Math.random()*W;p.y=Math.random()*H;p.a=200+Math.random()*400}}
+  g.lineCap='round';g.lineWidth=W>800?2.4:1.8;
+  for(i=0;i<NB;i++){var a2=bins[i];if(!a2.length)continue;g.strokeStyle=cols[i];g.beginPath();
+   for(k=0;k<a2.length;k+=4){g.moveTo(a2[k],a2[k+1]);g.lineTo(a2[k+2],a2[k+3])}g.stroke()}
+  requestAnimationFrame(frame)}
+ addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY});
+ addEventListener('resize',size);size();requestAnimationFrame(frame);
+})();
+</script>
+<script>
+(function(){var q=document.getElementById('pf');if(!q)return;
+ q.addEventListener('input',function(){var v=q.value.trim().toLowerCase();
+  document.querySelectorAll('#v-publications details.pb').forEach(function(d){var n=0;
+   d.querySelectorAll('li').forEach(function(li){var ok=!v||li.textContent.toLowerCase().indexOf(v)>-1;li.style.display=ok?'':'none';if(ok)n++});
+   d.style.display=n?'':'none';if(v)d.open=!!n})})})();
+</script>
+</body>
+</html>
