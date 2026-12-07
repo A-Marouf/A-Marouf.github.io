@@ -6,11 +6,11 @@
 <title>CV – Abderahmane Marouf</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#04101f;--ink:#e8f1fa;--mute:#9bb2c9;--cy:#38d6ee;--am:#ffb259;--glass:rgba(8,24,46,.58);--line:rgba(120,190,230,.22);
+:root{--bg:#04101f;--ink:#e8f1fa;--mute:#b9cbdd;--cy:#38d6ee;--am:#ffb259;--glass:rgba(255,255,255,.11);--line:rgba(120,190,230,.22);
  color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *,*::before,*::after{box-sizing:inherit}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+html{font-size:17.5px;scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 "IBM Plex Sans",system-ui,sans-serif}
 canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0}
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:1.4rem;padding:.9rem 1.2rem;overflow-x:auto;background:linear-gradient(var(--bg),transparent)}
 nav a{color:var(--mute);text-decoration:none;font-size:.92rem;white-space:nowrap}
@@ -57,18 +57,29 @@ footer{margin-top:4rem;color:var(--mute);font-size:.9rem}
 footer a{color:var(--cy)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.av{width:64px;height:64px;border-radius:50%;position:relative;overflow:hidden;flex:none;background:#0b2442;border:1px solid var(--line);display:grid;place-items:center;font:300 1.2rem Fraunces,serif;color:var(--cy)}
+h2{text-shadow:0 0 16px #050e2a,0 0 5px #050e2a}.av{width:64px;height:64px;border-radius:50%;position:relative;overflow:hidden;flex:none;background:#0b2442;border:1px solid var(--line);display:grid;place-items:center;font:300 1.2rem Fraunces,serif;color:var(--cy)}
 .av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .person{display:flex;gap:1rem;align-items:flex-start;margin:0 0 1rem}.person h3{margin:0;font-size:1.02rem}.person small{color:var(--am)}.person p{margin:.25rem 0 0;color:var(--mute);font-size:.92rem}
 .gal{display:flex;flex-wrap:wrap;gap:.6rem;margin:.5rem 0}.gal img{max-width:100%;max-height:230px;border-radius:10px;border:1px solid var(--line)}.gal img.big{max-height:330px;width:auto}
-.logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}.logos div{display:flex;gap:.8rem;align-items:center;color:var(--mute);font-size:.9rem}.logos img{height:44px;max-width:90px;object-fit:contain;background:#fff;border-radius:6px;padding:3px}
+.logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}.logos div{display:flex;gap:1rem;align-items:center;color:var(--mute);font-size:1rem}.logos img{height:74px;max-width:150px;object-fit:contain;background:#fff;border-radius:8px;padding:5px}.head-m{display:flex;gap:1rem;align-items:center}.head-m img{height:100px!important;max-width:210px!important}.head-m b{font-size:1.45rem;line-height:1.25}.head-m span{font-size:1.1rem}
 .tbl{width:100%;border-collapse:collapse;font-size:.9rem}.tbl th,.tbl td{text-align:left;padding:.4rem .5rem;border-bottom:1px solid var(--line)}.tbl th{color:var(--am);font-weight:500}.tbl td{color:var(--mute)}.tbl td:nth-child(3){color:var(--ink)}
 .tblw{overflow-x:auto}
 .skills h3{margin:.9rem 0 .3rem;font-size:.95rem;color:var(--am)}.skills span{display:inline-block;margin:.15rem .3rem .15rem 0;padding:.1rem .65rem;border:1px solid var(--line);border-radius:99px;font-size:.84rem;color:var(--mute)}
-.talk{display:flex;gap:1rem;align-items:center;margin:0 0 1rem}.talk img{height:48px;max-width:110px;object-fit:contain;background:#fff;border-radius:6px;padding:3px;flex:none}.talk p{margin:0;color:var(--mute);font-size:.94rem}.talk b{color:var(--ink)}
+.talk{display:flex;gap:1rem;align-items:center;margin:0 0 1rem}.talk img{height:78px;max-width:180px;object-fit:contain;background:#fff;border-radius:8px;padding:4px;flex:none}.talk img.xl{height:124px;max-width:270px}.talk p{margin:0;color:var(--mute);font-size:.94rem}.talk b{color:var(--ink)}
 .pubs{padding-left:1.2rem}.pubs li{margin:.55rem 0;color:var(--mute);font-size:.92rem}.pubs a{color:var(--cy)}.pubs b{color:var(--ink);font-weight:500}.pubs em{color:#c9d9ea}
 details.pb{border-top:1px solid var(--line);padding:.6rem 0}details.pb summary{font-weight:500}
 .pubs.plain{list-style:none;padding-left:0}.pubs .n{color:var(--am);font-size:.8rem;margin-right:.3rem}.tag{display:inline-block;font-size:.72rem;color:var(--am);border:1px solid var(--am);border-radius:99px;padding:0 .5rem;margin-left:.4rem}
+.visit{display:flex;gap:1rem;align-items:flex-start;margin:0 0 1.3rem}.visit:last-child{margin-bottom:0}.visit .vf svg{width:46px;height:31px;border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.4);display:block}.visit time{color:var(--am);font-size:.9rem}.visit h3{margin:.1rem 0;font-size:1.05rem}.visit p{margin:.25rem 0 0;color:var(--mute);font-size:.95rem}
+.mapbar{display:flex;gap:.5rem;margin:0 0 .8rem}.mapbar button{font:inherit;font-size:.9rem;color:var(--mute);background:var(--glass);border:1px solid var(--line);border-radius:99px;padding:.3rem 1rem;cursor:pointer}.mapbar button[aria-pressed=true]{color:var(--bg);background:var(--cy);border-color:var(--cy)}
+.mapbox{position:relative;height:440px;overflow:hidden;border-radius:12px;border:1px solid var(--line);background:#06142b;touch-action:pan-y;cursor:grab;user-select:none}.mapbox.g{cursor:grabbing}
+#tiles,#mks{position:absolute;inset:0}#tiles img{position:absolute;width:256px;height:256px;max-width:none;user-select:none;-webkit-user-drag:none}
+#lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#lines path{fill:none;stroke:rgba(56,214,238,.5);stroke-width:1.3;stroke-dasharray:4 4}
+.mk{position:absolute;width:26px;height:17px;margin:-8.5px 0 0 -13px;pointer-events:none}.mk .fl{display:block;width:26px;height:17px}.mk .fl svg{width:26px;height:17px;display:block;border-radius:2px;box-shadow:0 0 0 1.5px rgba(255,255,255,.75),0 2px 8px rgba(0,0,0,.7)}
+.mk .lab{position:absolute;top:50%;transform:translateY(-50%);font-size:.78rem;line-height:1.3;color:#fff;background:rgba(5,14,42,.82);padding:.05rem .5rem;border-radius:99px;white-space:nowrap;text-shadow:none}.lab.r{left:32px}.lab.l{right:32px}
+.mk.hub .hb{display:block;width:16px;height:16px;margin:.5px 5px;border-radius:50%;background:var(--cy);box-shadow:0 0 0 4px rgba(56,214,238,.3),0 0 18px var(--cy)}
+.zb{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px}.zb button{width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:rgba(5,14,42,.85);color:#fff;font:inherit;font-size:1.2rem;cursor:pointer}
+.attr{position:absolute;right:8px;bottom:6px;font-size:.68rem;color:rgba(255,255,255,.65);background:rgba(5,14,42,.7);padding:0 .4rem;border-radius:4px;pointer-events:none}
+.legend{list-style:none;padding:0;margin:1rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem 1.2rem}.legend li{display:flex;gap:.7rem;align-items:center;color:var(--mute);font-size:.92rem}.legend b{color:var(--ink);font-weight:500}.legend .lf svg{width:30px;height:20px;border-radius:3px;display:block;box-shadow:0 0 0 1px rgba(255,255,255,.4)}
 </style>
 </head>
 <body>
@@ -78,7 +89,7 @@ details.pb{border-top:1px solid var(--line);padding:.6rem 0}details.pb summary{f
  <h1>Abderahmane Marouf</h1>
  <p class="role">Associate Professor · University of Strasbourg · ICUBE</p>
  <div class="photo" id="photo"><span aria-hidden="true">AM</span><img src="images/Abderahmane-Marouf.jpg" alt="Abderahmane Marouf" onerror="this.remove()"></div>
- <p class="lede">My group simulates how fluids separate, mix, boil and condense, from turbulent wakes on wings to bubbles on heated surfaces. The stream behind this page is one of those flows: wind swirling in the spirit of Van Gogh.</p>
+ <p class="lede">My lab focuses on Energy and Environment topics regarding fluid mechanics modeling and experiments. Reduction of CO₂ emissions in Aerodynamics, heat recovery Multiphase, application of AI for fluid mechanics.</p>
  <div class="links">
   <a href="https://scholar.google.com/citations?user=NL3l9YcAAAAJ&hl=en">Google Scholar</a>
   <a href="https://www.researchgate.net/profile/Abderahmane-Marouf">ResearchGate</a>
@@ -98,20 +109,51 @@ details.pb{border-top:1px solid var(--line);padding:.6rem 0}details.pb summary{f
   <ul class="tl">
    <li><time>2021–now</time><span>Associate Professor, University of Strasbourg</span></li>
    <li><time>Postdoc</time><span>H2020 CleanSky2, with Leonardo Helicopters (Italy) and CFS Engineering (Switzerland)</span></li>
-   <li><time>Visits</time><span>Nagoya University (turbulence interfaces), EPFL (NSMB code), Polytechnique Montréal (multiphase code)</span></li>
+   
    <li><time>2017–2020</time><span>PhD, Aerodynamics and turbulence modelling, Strasbourg / INP Toulouse, IMFT</span></li>
    <li><time>2015–2017</time><span>MSc, Computational Engineering Science, Strasbourg</span></li>
    <li><time>2013–2015</time><span>MSc, Aeronautics, IAES</span></li>
-   <li><time>2010–2013</time><span>BSc, Aeronautical Engineering, IAES</span></li>
+   
   </ul>
-  <p style="color:var(--mute);margin-bottom:0">Collaborators include ONERA, CIRA, DLR, NLR, IMFT, POLIMI, NTUA, HKA Karlsruhe, ENSMA, LEGI and Ontario Tech.</p>
+  
  </div>
-</section><section id="awards"><h2>Awards</h2>
+</section><section id="visits"><h2>Research visits</h2><div class="panel"><div class="visit"><div class="vf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="6" fill="#BC002D"/></svg></div><div><time>Feb – Mar 2023</time><h3>Visiting researcher, Nagoya University</h3><p>Research Center for Flight Engineering, Nagoya, Japan. Turbulent / non-turbulent interfaces applied to wakes and shear zones, with Ass. Prof. Tomoaki Watanabe.</p></div></div><div class="visit"><div class="vf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="30" height="20" fill="#DA291C"/><rect x="12" y="4" width="6" height="12" fill="#fff"/><rect x="7" y="7" width="16" height="6" fill="#fff"/></svg></div><div><time>Nov 2022 (2 weeks)</time><h3>Visiting researcher, CFS Engineering</h3><p>EPFL Innovation Park, Lausanne, Switzerland. Development of structured meshes on complete aircraft with ICEM-ANSYS multiblock and the Chimera overset method, with Dr. Jan B. Vos.</p></div></div><div class="visit"><div class="vf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="7.5" height="20" fill="#D52B1E"/><rect x="22.5" width="7.5" height="20" fill="#D52B1E"/><polygon fill="#D52B1E" points="15,3.2 16.3,5.6 17.6,5 17.2,8 19.3,6.6 19,8.4 20.7,8 19.9,10.3 21,10.9 17.4,13 17.7,14.3 15.6,13.7 15.6,16.8 14.4,16.8 14.4,13.7 12.3,14.3 12.6,13 9,10.9 10.1,10.3 9.3,8 11,8.4 10.7,6.6 12.8,8 12.4,5 13.7,5.6"/></svg></div><div><time>Jul – Aug 2022</time><h3>Visiting researcher, Polytechnique Montréal</h3><p>Mechanical Engineering Department, Montréal, Canada. Collaboration on the development of a 3D unstructured CFD code in Chapel with distributed memory, for multi-physics aeronautical applications, with Prof. Eric Laurendeau.</p></div></div><div class="visit"><div class="vf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg></div><div><time>Oct 2020 – present</time><h3>Associate researcher, IMFT</h3><p>Institut de Mécanique des Fluides de Toulouse, France. National ANR project EMBIA (Electrical Multiscale Bio-inspired live-skin Interfaces in Aeronautics): development of new CFD and machine-learning methods, with Dr. Marianna Braza.</p></div></div></div></section><section id="awards"><h2>Awards</h2>
  <div class="panel"><ul style="margin:0;color:var(--ink)">
   <li>PRACE Success Story in Engineering</li>
   <li>Best Oral Presentation, 3AF International Conference (2018)</li>
   <li>Best Poster, IUTAM and University of Strasbourg</li></ul></div>
-</section></div>
+</section><section id="collab"><h2>Collaborations</h2><div class="panel"><div class="mapbar" role="group" aria-label="Map view"><button type="button" data-v="eu" aria-pressed="true">Europe</button><button type="button" data-v="ca" aria-pressed="false">Canada</button></div><div class="mapbox" id="mapbox"><div id="tiles"></div><svg id="lines" aria-hidden="true"></svg><div id="mks"></div><div class="zb"><button type="button" id="zi" aria-label="Zoom in">+</button><button type="button" id="zo" aria-label="Zoom out">−</button></div><div class="attr">© OpenStreetMap contributors © CARTO</div></div><ul class="legend"><li><span class="lf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg></span><span><b>ONERA</b><br>Toulouse, France</span></li><li><span class="lf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="10" height="20" fill="#009246"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#CE2B37"/></svg></span><span><b>CIRA</b><br>Capua, Italy</span></li><li><span class="lf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="30" height="7" fill="#000"/><rect y="7" width="30" height="6.5" fill="#DD0000"/><rect y="13.4" width="30" height="6.6" fill="#FFCE00"/></svg></span><span><b>DLR</b><br>Cologne, Germany</span></li><li><span class="lf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg></span><span><b>IMFT</b><br>Toulouse, France</span></li><li><span class="lf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="10" height="20" fill="#009246"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#CE2B37"/></svg></span><span><b>POLIMI</b><br>Milan, Italy</span></li><li><span class="lf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="30" height="7" fill="#000"/><rect y="7" width="30" height="6.5" fill="#DD0000"/><rect y="13.4" width="30" height="6.6" fill="#FFCE00"/></svg></span><span><b>HKA Karlsruhe</b><br>Karlsruhe, Germany</span></li><li><span class="lf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="7.5" height="20" fill="#D52B1E"/><rect x="22.5" width="7.5" height="20" fill="#D52B1E"/><polygon fill="#D52B1E" points="15,3.2 16.3,5.6 17.6,5 17.2,8 19.3,6.6 19,8.4 20.7,8 19.9,10.3 21,10.9 17.4,13 17.7,14.3 15.6,13.7 15.6,16.8 14.4,16.8 14.4,13.7 12.3,14.3 12.6,13 9,10.9 10.1,10.3 9.3,8 11,8.4 10.7,6.6 12.8,8 12.4,5 13.7,5.6"/></svg></span><span><b>Ontario Tech</b><br>Oshawa, Ontario, Canada</span></li><li><span class="lf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg></span><span><b>LEGI</b><br>Grenoble, France</span></li><li><span class="lf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="30" height="20" fill="#DA291C"/><rect x="12" y="4" width="6" height="12" fill="#fff"/><rect x="7" y="7" width="16" height="6" fill="#fff"/></svg></span><span><b>CFS Engineering</b><br>Lausanne, Switzerland</span></li><li><span class="lf"><svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg></span><span><b>ENSMA</b><br>Poitiers, France</span></li></ul></div></section><script>
+(function(){
+var FL={"fr": "<svg viewBox=\"0 0 30 20\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-hidden=\"true\"><rect width=\"10\" height=\"20\" fill=\"#0055A4\"/><rect x=\"10\" width=\"10\" height=\"20\" fill=\"#fff\"/><rect x=\"20\" width=\"10\" height=\"20\" fill=\"#EF4135\"/></svg>", "de": "<svg viewBox=\"0 0 30 20\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-hidden=\"true\"><rect width=\"30\" height=\"7\" fill=\"#000\"/><rect y=\"7\" width=\"30\" height=\"6.5\" fill=\"#DD0000\"/><rect y=\"13.4\" width=\"30\" height=\"6.6\" fill=\"#FFCE00\"/></svg>", "it": "<svg viewBox=\"0 0 30 20\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-hidden=\"true\"><rect width=\"10\" height=\"20\" fill=\"#009246\"/><rect x=\"10\" width=\"10\" height=\"20\" fill=\"#fff\"/><rect x=\"20\" width=\"10\" height=\"20\" fill=\"#CE2B37\"/></svg>", "ch": "<svg viewBox=\"0 0 30 20\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-hidden=\"true\"><rect width=\"30\" height=\"20\" fill=\"#DA291C\"/><rect x=\"12\" y=\"4\" width=\"6\" height=\"12\" fill=\"#fff\"/><rect x=\"7\" y=\"7\" width=\"16\" height=\"6\" fill=\"#fff\"/></svg>", "jp": "<svg viewBox=\"0 0 30 20\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-hidden=\"true\"><rect width=\"30\" height=\"20\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"6\" fill=\"#BC002D\"/></svg>", "ca": "<svg viewBox=\"0 0 30 20\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-hidden=\"true\"><rect width=\"30\" height=\"20\" fill=\"#fff\"/><rect width=\"7.5\" height=\"20\" fill=\"#D52B1E\"/><rect x=\"22.5\" width=\"7.5\" height=\"20\" fill=\"#D52B1E\"/><polygon fill=\"#D52B1E\" points=\"15,3.2 16.3,5.6 17.6,5 17.2,8 19.3,6.6 19,8.4 20.7,8 19.9,10.3 21,10.9 17.4,13 17.7,14.3 15.6,13.7 15.6,16.8 14.4,16.8 14.4,13.7 12.3,14.3 12.6,13 9,10.9 10.1,10.3 9.3,8 11,8.4 10.7,6.6 12.8,8 12.4,5 13.7,5.6\"/></svg>"},P=[["ONERA", "fr", "Toulouse", 43.571, 1.47, "l", [-4, -9]], ["CIRA", "it", "Capua", 41.103, 14.209, "r", [0, 0]], ["DLR", "de", "Cologne", 50.859, 7.12, "l", [0, 0]], ["IMFT", "fr", "Toulouse", 43.568, 1.468, "r", [4, 9]], ["POLIMI", "it", "Milan", 45.478, 9.227, "r", [0, 0]], ["HKA Karlsruhe", "de", "Karlsruhe", 49.015, 8.393, "r", [10, -7]], ["Ontario Tech", "ca", "Oshawa, Ontario", 43.946, -78.896, "r", [0, 0]], ["LEGI", "fr", "Grenoble", 45.193, 5.767, "r", [4, 6]], ["CFS Engineering", "ch", "Lausanne", 46.517, 6.561, "l", [0, 6]], ["ENSMA", "fr", "Poitiers", 46.667, 0.367, "l", [0, 0]]],HUB={la:48.58,lo:7.75},box=document.getElementById('mapbox');if(!box)return;
+var tl=document.getElementById('tiles'),ln=document.getElementById('lines'),mk=document.getElementById('mks'),z=5,C={la:46.2,lo:6.5},W,H,cache={},els=[],hub,
+ V={eu:{la:46.2,lo:6.5,z:innerWidth<650?4:5},ca:{la:44.0,lo:-79.0,z:6}};
+function px(la,lo,zz){var s=256*Math.pow(2,zz),r=la*Math.PI/180;return[(lo+180)/360*s,(1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*s]}
+function un(x,y,zz){var s=256*Math.pow(2,zz),n=Math.PI*(1-2*y/s);return[180/Math.PI*Math.atan(.5*(Math.exp(n)-Math.exp(-n))),x/s*360-180]}
+P.forEach(function(p){var d=document.createElement('div');d.className='mk';d.innerHTML='<i class="fl">'+FL[p[1]]+'</i><span class="lab '+p[5]+'">'+p[0]+'</span>';mk.appendChild(d);els.push(d)});
+hub=document.createElement('div');hub.className='mk hub';hub.innerHTML='<i class="hb"></i><span class="lab l">ICube, Strasbourg</span>';mk.appendChild(hub);
+function draw(){W=box.clientWidth;H=box.clientHeight;if(!W)return;
+ var c=px(C.la,C.lo,z),ox=c[0]-W/2,oy=c[1]-H/2,n=Math.pow(2,z),x0=Math.floor(ox/256),x1=Math.floor((ox+W)/256),y0=Math.max(0,Math.floor(oy/256)),y1=Math.min(n-1,Math.floor((oy+H)/256)),keep={},x,y,k;
+ for(x=x0;x<=x1;x++)for(y=y0;y<=y1;y++){var tx=((x%n)+n)%n,key=z+'/'+x+'/'+y;keep[key]=1;var im=cache[key];
+  if(!im){im=new Image();im.alt='';im.draggable=false;im.className='t';im.onerror=function(){this.style.display='none'};
+   im.src='https://'+'abc'[(tx+y)%3]+'.basemaps.cartocdn.com/dark_all/'+z+'/'+tx+'/'+y+'.png';tl.appendChild(im);cache[key]=im}
+  im.style.left=(x*256-ox)+'px';im.style.top=(y*256-oy)+'px'}
+ for(k in cache)if(!keep[k]){cache[k].remove();delete cache[k]}
+ var h=px(HUB.la,HUB.lo,z),hx=h[0]-ox,hy=h[1]-oy,paths='';
+ hub.style.left=hx+'px';hub.style.top=hy+'px';
+ P.forEach(function(p,i){var q=px(p[3],p[4],z),qx=q[0]-ox,qy=q[1]-oy,mx=(hx+qx)/2,my=(hy+qy)/2,dx=qx-hx,dy=qy-hy;
+  paths+='<path d="M'+hx+' '+hy+' Q'+(mx-dy*.18)+' '+(my+dx*.18)+' '+qx+' '+qy+'"/>';
+  els[i].style.left=(qx+p[6][0])+'px';els[i].style.top=(qy+p[6][1])+'px'});
+ ln.innerHTML=paths}
+var sx,sy,sc,drag=false;
+box.addEventListener('pointerdown',function(e){if(e.target.closest('.zb'))return;drag=true;sx=e.clientX;sy=e.clientY;sc=px(C.la,C.lo,z);box.setPointerCapture(e.pointerId);box.classList.add('g')});
+box.addEventListener('pointermove',function(e){if(!drag)return;var r=un(sc[0]-(e.clientX-sx),sc[1]-(e.clientY-sy),z);C.la=Math.max(-80,Math.min(80,r[0]));C.lo=r[1];draw()});
+function up(){drag=false;box.classList.remove('g')}box.addEventListener('pointerup',up);box.addEventListener('pointercancel',up);
+document.getElementById('zi').onclick=function(){z=Math.min(8,z+1);draw()};document.getElementById('zo').onclick=function(){z=Math.max(3,z-1);draw()};
+document.querySelectorAll('.mapbar button').forEach(function(b){b.onclick=function(){var v=V[b.dataset.v];C={la:v.la,lo:v.lo};z=v.z;document.querySelectorAll('.mapbar button').forEach(function(o){o.setAttribute('aria-pressed',o===b)});draw()}});
+addEventListener('resize',draw);addEventListener('hashchange',function(){setTimeout(draw,60)});
+C={la:V.eu.la,lo:V.eu.lo};z=V.eu.z;draw();
+})();
+</script></div>
 <footer id="contact"><h2>Contact</h2>
  <p><a href="mailto:amarouf@unistra.fr">amarouf@unistra.fr</a><br>ICube Laboratory, UMR 7357, Manufacture des tabacs, 1 cour des Cigarières, 67070 Strasbourg</p></footer>
 </main>
