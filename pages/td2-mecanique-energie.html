@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TD2 Mécanique – Chapitre Énergie</title>
+<style>
+  :root {
+    --fond: #ffffff;
+    --texte: #1f2933;
+    --discret: #5f6c7b;
+    --bleu: #1d4ed8;
+    --bleu-clair: #eef3ff;
+    --trait: #d9dee5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--texte);
+    background: var(--fond);
+  }
+  header {
+    background: var(--bleu);
+    color: #fff;
+    padding: 36px 20px;
+  }
+  header h1 { margin: 0; font-size: 1.7rem; font-weight: 700; }
+  header p { margin: 6px 0 0; opacity: .85; }
+  main { max-width: 820px; margin: 0 auto; padding: 24px 20px 60px; }
+  section { padding: 28px 0; border-bottom: 1px solid var(--trait); }
+  section:last-child { border-bottom: none; }
+  h2 { font-size: 1.35rem; margin: 0 0 14px; color: var(--bleu); }
+  h3 { font-size: 1.05rem; margin: 18px 0 6px; }
+  .enonce {
+    border: 1px solid var(--trait);
+    padding: 14px 16px;
+    margin: 10px 0 14px;
+    background: #fafbfc;
+  }
+  .enonce ol { padding-left: 22px; }
+  .enonce li { margin-bottom: 8px; }
+  .video {
+    display: inline-block;
+    padding: 9px 16px;
+    background: var(--bleu);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: .95rem;
+  }
+  .video:hover, .video:focus-visible { background: #1e40af; }
+  .vec { position: relative; font-style: italic; }
+  .vec::before {
+    content: "→";
+    position: absolute;
+    top: -.6em;
+    left: .1em;
+    font-size: .7em;
+    font-style: normal;
+  }
+  .figure { text-align: center; margin: 14px 0; }
+  .figure svg { width: 100%; max-width: 480px; height: auto; }
+  .equation { text-align: center; font-size: 1.05rem; margin: 10px 0; }
+  .lecteur { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 10px 0 14px; background: #000; }
+  .lecteur iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    header h1 { font-size: 1.4rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>TD2 Mécanique – Chapitre Énergie</h1>
+  <p>Exercices et explications en vidéo</p>
+</header>
+
+<main>
+
+  <!-- ===== EXERCICE 3.5 ===== -->
+  <section id="exercice-3-5">
+    <h2>Exercice 3.5 : Saut à ski</h2>
+    <div class="enonce">
+      <p>Un skieur de masse <i>m</i>, assimilé à un point matériel, effectue un saut sur un tremplin de saut à ski (voir figure). Il part du point <i>A</i> sans vitesse initiale, glisse sans frottement sur la piste et prend son envol au point <i>B</i> avec une vitesse horizontale <span class="vec">v</span><sub>B</sub>. Il atterrit au point <i>C</i> de la piste. On utilisera la base (<i>O</i> ; <span class="vec">u</span><sub>x</sub>, <span class="vec">u</span><sub>y</sub>) représentée sur la figure. Le point <i>A</i> se situe à une hauteur <i>h</i><sub>A</sub> et le point <i>B</i> à une hauteur <i>h</i><sub>B</sub> par rapport à la piste d’atterrissage.</p>
+
+      <div class="figure">
+        <svg viewBox="0 0 470 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tremplin de saut à ski : départ en A à la hauteur hA, envol en B à la hauteur hB, atterrissage en C sur l’axe Ox">
+          <defs>
+            <marker id="fn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/>
+            </marker>
+            <marker id="fb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/>
+            </marker>
+          </defs>
+          <g font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1f2933">
+            <!-- axes -->
+            <line x1="45" y1="190" x2="450" y2="190" stroke="#1f2933" stroke-width="2.5" marker-end="url(#fn)"/>
+            <line x1="215" y1="190" x2="215" y2="12" stroke="#1f2933" stroke-width="2" marker-end="url(#fn)"/>
+            <!-- profil du tremplin -->
+            <polyline points="45,190 45,35 125,105 215,105" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+            <!-- point A et B -->
+            <circle cx="45" cy="35" r="6" fill="#bbb" stroke="#1f2933" stroke-width="1.5"/>
+            <circle cx="215" cy="105" r="6" fill="#bbb" stroke="#1f2933" stroke-width="1.5"/>
+            <text x="22" y="30">A</text>
+            <text x="190" y="98">B</text>
+            <text x="212" y="212" text-anchor="end" dx="-6">O</text>
+            <!-- C -->
+            <line x1="340" y1="184" x2="340" y2="196" stroke="#1f2933" stroke-width="2"/>
+            <text x="340" y="172" text-anchor="middle">C</text>
+            <!-- hauteurs -->
+            <text x="16" y="125" font-style="italic">h<tspan font-size="11" dy="4">A</tspan></text>
+            <text x="224" y="152" font-style="italic">h<tspan font-size="11" dy="4">B</tspan></text>
+            <text x="445" y="212" font-style="italic" text-anchor="middle">x</text>
+            <text x="228" y="22" font-style="italic">y</text>
+            <!-- vecteurs -->
+            <line x1="228" y1="105" x2="262" y2="105" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#fb)"/>
+            <text x="238" y="88" fill="#1d4ed8" font-style="italic">v<tspan font-size="11" dy="4">B</tspan></text>
+            <line x1="62" y1="49" x2="92" y2="71" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#fb)"/>
+            <text x="72" y="44" fill="#1d4ed8" font-style="italic">v<tspan font-size="11" dy="4">A</tspan></text>
+            <line x1="225" y1="185" x2="262" y2="185" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#fb)"/>
+            <text x="238" y="212" fill="#1d4ed8" font-style="italic">u<tspan font-size="11" dy="4">x</tspan></text>
+            <line x1="203" y1="185" x2="203" y2="150" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#fb)"/>
+            <text x="176" y="140" fill="#1d4ed8" font-style="italic">u<tspan font-size="11" dy="4">y</tspan></text>
+          </g>
+        </svg>
+      </div>
+
+      <ol>
+        <li>Énoncer le théorème de l’énergie mécanique.</li>
+        <li>Exprimer le travail élémentaire d<i>W</i> du poids du skieur au cours d’un déplacement élémentaire. En déduire l’expression de l’énergie potentielle de pesanteur <i>E</i><sub>p</sub>. On prendra <i>E</i><sub>p</sub>(<i>y</i> = 0) = 0.</li>
+        <li>Donner les énergies potentielles <i>E</i><sub><i>mp</i></sub>, cinétiques <i>E</i><sub><i>mc</i></sub> et mécaniques <i>E</i><sub><i>mm</i></sub> du skieur en A et en B.</li>
+        <li>Exprimer le module de la vitesse <i>v</i><sub>B</sub> en fonction de <i>h</i><sub>A</sub> et <i>h</i><sub>B</sub>.</li>
+        <li>On constate qu’en fait, le skieur est doté en B d’une vitesse <i>v</i>′<sub>B</sub> inférieure à celle attendue, due à la présence de forces de frottement lorsque le skieur glisse sur le tremplin. En déduire l’expression du travail des forces de frottement en fonction de <i>m</i>, <i>g</i>, <i>h</i><sub>A</sub>, <i>h</i><sub>B</sub> et <i>v</i>′<sub>B</sub>.</li>
+      </ol>
+    </div>
+
+    <h3>Vidéo 1</h3>
+    <div class="lecteur">
+      <iframe src="https://pod.unistra.fr/video/65096-bandicam-2026-12-08t07-59-13-202zwebm/?is_iframe=true" title="Exercice 3.5 – vidéo 1" allowfullscreen></iframe>
+    </div>
+    <p><a class="video" href="https://pod.unistra.fr/video/65096-bandicam-2026-12-08t07-59-13-202zwebm/" target="_blank" rel="noopener">Ouvrir la vidéo 1 dans un nouvel onglet</a></p>
+
+    <h3>Vidéo 2</h3>
+    <div class="lecteur">
+      <iframe src="https://pod.unistra.fr/video/65097-bandicam-2026-12-08t08-24-12-780zwebm/?is_iframe=true" title="Exercice 3.5 – vidéo 2" allowfullscreen></iframe>
+    </div>
+    <p><a class="video" href="https://pod.unistra.fr/video/65097-bandicam-2026-12-08t08-24-12-780zwebm/" target="_blank" rel="noopener">Ouvrir la vidéo 2 dans un nouvel onglet</a></p>
+
+    <h3>Vidéo 3</h3>
+    <div class="lecteur">
+      <iframe src="https://pod.unistra.fr/video/65105-bandicam-2026-12-08t08-46-53-598zwebm/?is_iframe=true" title="Exercice 3.5 – vidéo 3" allowfullscreen></iframe>
+    </div>
+    <p><a class="video" href="https://pod.unistra.fr/video/65105-bandicam-2026-12-08t08-46-53-598zwebm/" target="_blank" rel="noopener">Ouvrir la vidéo 3 dans un nouvel onglet</a></p>
+  </section>
+
+  <!-- ===== EXERCICE 3.8 ===== -->
+  <section id="exercice-3-8">
+    <h2>Exercice 3.8 : Travail d’une force constante</h2>
+    <div class="enonce">
+      <p>On considère une force constante</p>
+      <p class="equation"><span class="vec">F</span> = <i>F</i><sub>0<i>x</i></sub> <span class="vec">u</span><sub><i>x</i></sub> + <i>F</i><sub>0<i>y</i></sub> <span class="vec">u</span><sub><i>y</i></sub>,</p>
+      <p>où <i>F</i><sub>0<i>x</i></sub> et <i>F</i><sub>0<i>y</i></sub> sont des constantes et (<span class="vec">u</span><sub><i>x</i></sub>, <span class="vec">u</span><sub><i>y</i></sub>) les vecteurs unitaires de la base cartésienne associée au repère (<i>O</i>, <span class="vec">u</span><sub><i>x</i></sub>, <span class="vec">u</span><sub><i>y</i></sub>).</p>
+      <ol>
+        <li>Calculer le travail de la force <span class="vec">F</span> exercée sur une particule qui se déplace de l’origine <i>O</i> jusqu’au point <i>B</i> de coordonnées (<i>x</i><sub>B</sub>, <i>y</i><sub>B</sub>).<br>Est-il nécessaire de préciser le chemin suivi par la particule ?</li>
+        <li>La force <span class="vec">F</span> dérive-t-elle d’une énergie potentielle ? Si oui, déterminer l’expression de cette énergie potentielle.</li>
+        <li>Calculer numériquement le travail de la force pour
+          <p class="equation"><i>F</i><sub>0<i>x</i></sub> = 7 N, &nbsp;&nbsp; <i>F</i><sub>0<i>y</i></sub> = −2 N, &nbsp;&nbsp; <i>x</i><sub>B</sub> = −3 cm, &nbsp;&nbsp; <i>y</i><sub>B</sub> = 2 cm.</p>
+        </li>
+        <li>Une particule de masse <i>m</i> = 1 kg arrive au point <i>B</i> avec une vitesse nulle. Déterminer sa vitesse au point <i>O</i>.</li>
+        <li>Plus généralement, que peut-on conclure concernant le travail d’une force constante entre deux points donnés ?</li>
+      </ol>
+    </div>
+    <!-- Pour ajouter une vidéo : colle ici un bloc <div class="lecteur"> comme ci-dessus -->
+  </section>
+
+</main>
+
+</body>
+</html>
