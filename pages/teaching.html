@@ -160,7 +160,7 @@ addEventListener('hashchange',route);route();
   for(i=0;i<NB;i++){var a2=bins[i];if(!a2.length)continue;g.strokeStyle=cols[i];g.beginPath();
    for(k=0;k<a2.length;k+=4){g.moveTo(a2[k],a2[k+1]);g.lineTo(a2[k+2],a2[k+3])}g.stroke()}
   requestAnimationFrame(frame)}
- addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY});
+ 
  addEventListener('resize',size);size();requestAnimationFrame(frame);
 })();
 </script>
